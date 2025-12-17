@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>dragon Scan (local)</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="apple-touch-icon.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>dragon Scan (local)</h1>
+  </header>
+
+  <main>
+    <div class="controls">
+      <button id="newMangaBtn">+ Novo Mangá</button>
+      <button id="exportBtn">Exportar JSON</button>
+      <button id="importBtn">Importar JSON</button>
+      <input id="importFile" type="file" accept="application/json" hidden>
+    </div>
+
+    <section id="mangaList" class="grid"></section>
+  </main>
+
+  <div id="readerModal" class="modal hidden">
+    <button class="close" id="closeReader">✕</button>
+    <button class="nav left" id="prevPage">◀</button>
+    <div class="viewer">
+      <img id="readerImage" alt="Página do capítulo">
+      <div id="pageInfo"></div>
+    </div>
+    <button class="nav right" id="nextPage">▶</button>
+  </div>
+
+  <input type="file" id="pagesInput" accept="image/*" multiple hidden>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Scan</title>
+</head>
+<body>
+    
+</body>
+</html>
